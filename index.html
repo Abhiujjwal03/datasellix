@@ -1,11 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="DataSellix transforms business data into actionable insights with Power BI, SQL, sales analytics and reporting solutions.">
+    <meta name="description" content="DataSellix provides data analytics, Power BI dashboards, SQL analysis, sales analytics and reporting automation solutions.">
     <meta name="keywords" content="Data Analytics, Power BI, SQL, Sales Analytics, MIS Reporting, Excel Automation">
     <meta name="author" content="Abhishek">
 
@@ -23,13 +22,11 @@
 
 <body>
 
-    <!-- NAVIGATION -->
-    <header class="header">
+    <!-- HEADER -->
+    <header class="header" id="header">
 
         <a href="#home" class="logo">
-            <img src="datasellix-logo.png"
-                 alt="DataSellix"
-                 style="width:200px; height:auto; display:block;">
+            <img src="datasellix-logo.png" alt="DataSellix Logo">
         </a>
 
         <nav class="navbar" id="navbar">
@@ -40,14 +37,13 @@
             <a href="#contact">Contact</a>
         </nav>
 
-        <div class="social-links" style="display:flex; gap:15px; align-items:center;">
+        <div class="header-right">
             <a href="https://www.linkedin.com/in/abhishek-ujjwal00/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
             <a href="https://github.com/Abhiujjwal03" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="#contact" class="nav-btn">Let's Talk ↗</a>
         </div>
 
-        <a href="#contact" class="nav-btn">Let's Talk ↗</a>
-
-        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
             ☰
         </button>
 
@@ -83,7 +79,6 @@
             </div>
 
             <div class="hero-trust">
-
                 <div>
                     <strong>SQL</strong>
                     <span>Data Analysis</span>
@@ -98,75 +93,78 @@
                     <strong>Excel</strong>
                     <span>Automation</span>
                 </div>
-
             </div>
 
         </div>
 
-        <!-- DASHBOARD VISUAL -->
+
+        <!-- SAMPLE DASHBOARD VISUAL -->
         <div class="dashboard-wrapper">
 
             <div class="dashboard-card">
 
                 <div class="dashboard-top">
                     <div>
-                        <span class="dashboard-label">ANALYTICS OVERVIEW</span>
-                        <h3>Business Performance</h3>
+                        <span class="dashboard-label">SAMPLE PREVIEW</span>
+                        <h3>Business Overview</h3>
                     </div>
-
-                    <span class="live-tag">● LIVE PREVIEW</span>
+                    <span class="live-indicator">● Sample</span>
                 </div>
 
-                <div class="dashboard-metrics">
+                <div class="dashboard-stats">
 
-                    <div class="metric">
+                    <div class="stat-box">
                         <span>Total Revenue</span>
-                        <h2>₹24.8L</h2>
-                        <small>Illustrative data</small>
+                        <strong>₹24.8L</strong>
+                        <small>Illustrative figure</small>
                     </div>
 
-                    <div class="metric">
+                    <div class="stat-box">
                         <span>Growth</span>
-                        <h2>+18.6%</h2>
-                        <small>Illustrative data</small>
+                        <strong>+18.6%</strong>
+                        <small>Illustrative figure</small>
                     </div>
 
                 </div>
 
-                <div class="chart-heading">
-                    <span>Performance Trend</span>
-                    <span>Sample Visualization</span>
-                </div>
+                <div class="chart-card">
 
-                <div class="chart-area">
-
-                    <div class="chart-y">
-                        <span>100</span>
-                        <span>75</span>
-                        <span>50</span>
-                        <span>25</span>
+                    <div class="chart-heading">
+                        <strong>Sales Performance</strong>
+                        <span>Sample Visualization</span>
                     </div>
 
-                    <div class="bars">
-                        <div style="height:35%"></div>
-                        <div style="height:55%"></div>
-                        <div style="height:45%"></div>
-                        <div style="height:75%"></div>
-                        <div style="height:60%"></div>
-                        <div style="height:90%"></div>
-                        <div style="height:100%"></div>
+                    <div class="chart-area">
+
+                        <div class="chart-y">
+                            <span>100</span>
+                            <span>75</span>
+                            <span>50</span>
+                            <span>25</span>
+                        </div>
+
+                        <div class="bars">
+                            <div style="height:35%"></div>
+                            <div style="height:55%"></div>
+                            <div style="height:45%"></div>
+                            <div style="height:75%"></div>
+                            <div style="height:60%"></div>
+                            <div style="height:90%"></div>
+                            <div style="height:100%"></div>
+                        </div>
+
                     </div>
 
-                </div>
+                    <div class="chart-months">
+                        <span>Jan</span>
+                        <span>Feb</span>
+                        <span>Mar</span>
+                        <span>Apr</span>
+                        <span>May</span>
+                        <span>Jun</span>
+                        <span>Jul</span>
+                    </div>
 
-                <div class="chart-months">
-                    <span>Jan</span>
-                    <span>Feb</span>
-                    <span>Mar</span>
-                    <span>Apr</span>
-                    <span>May</span>
-                    <span>Jun</span>
-                    <span>Jul</span>
                 </div>
 
                 <div class="dashboard-footer">
@@ -187,8 +185,9 @@
     <section class="about section" id="about">
 
         <div class="section-heading">
-            <span class="eyebrow">ABOUT DAT A SELLIX</span>
+            <span class="eyebrow">ABOUT DATASELLIX</span>
             <h2>Making Data Work <span>For You.</span></h2>
+            <p>Turning business information into meaningful insights.</p>
         </div>
 
         <div class="about-content">
@@ -213,6 +212,7 @@
 
             </div>
 
+
             <div class="about-highlight">
 
                 <div class="highlight-icon">✦</div>
@@ -224,7 +224,7 @@
 
             </div>
 
-            <!-- FOUNDER -->
+
             <div class="founder-info">
 
                 <span>FOUNDER</span>
@@ -233,7 +233,12 @@
 
                 <p>Founder & Data Analytics Specialist</p>
 
-                <a href="mailto:datasellix.business@gmail.com">
+                <div class="founder-socials">
+                    <a href="https://www.linkedin.com/in/abhishek-ujjwal00/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                    <a href="https://github.com/Abhiujjwal03" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                </div>
+
+                <a href="mailto:datasellix.business@gmail.com" class="founder-contact">
                     Contact Founder ↗
                 </a>
 
@@ -258,6 +263,7 @@
             </p>
 
         </div>
+
 
         <div class="service-grid">
 
@@ -284,22 +290,22 @@
 
             <div class="service-card">
                 <div class="service-icon">⌘</div>
-                <h3>SQL Solutions</h3>
-                <p>Data extraction, database queries, validation and analytical reporting.</p>
+                <h3>SQL & Data Management</h3>
+                <p>Organise, query and analyse business data using structured SQL solutions.</p>
                 <span class="service-number">04</span>
             </div>
 
             <div class="service-card">
                 <div class="service-icon">▤</div>
                 <h3>MIS Reporting</h3>
-                <p>Structured reporting, KPI monitoring and business performance tracking.</p>
+                <p>Structured business reporting to monitor performance and operations.</p>
                 <span class="service-number">05</span>
             </div>
 
             <div class="service-card">
                 <div class="service-icon">⚙</div>
                 <h3>Excel Automation</h3>
-                <p>Improve reporting workflows with advanced Excel and VBA automation.</p>
+                <p>Streamline repetitive reporting tasks through Excel formulas and VBA automation.</p>
                 <span class="service-number">06</span>
             </div>
 
@@ -308,57 +314,33 @@
     </section>
 
 
-    <!-- WHY CHOOSE US -->
+    <!-- WHY DATASELLIX -->
     <section class="why section">
 
-        <div class="why-content">
-
+        <div class="section-heading">
             <span class="eyebrow">WHY DATASELLIX</span>
-
-            <h2>
-                Less Complexity.<br>
-                <span>More Clarity.</span>
-            </h2>
-
-            <p>
-                Business data should help you make decisions, not make
-                your work more complicated. We focus on clarity,
-                accuracy and practical insights.
-            </p>
-
-            <a href="#contact" class="btn-primary">
-                Start a Conversation ↗
-            </a>
-
+            <h2>Data With a <span>Clear Purpose.</span></h2>
+            <p>Practical reporting and analytics focused on business clarity.</p>
         </div>
 
-        <div class="why-points">
+        <div class="why-grid">
 
             <div class="why-item">
-                <span>01</span>
-
-                <div>
-                    <h3>Insight-Driven Approach</h3>
-                    <p>Focus on insights that support real business decisions.</p>
-                </div>
+                <div class="why-icon">✦</div>
+                <h3>Business Focused</h3>
+                <p>Insights designed around business questions and measurable objectives.</p>
             </div>
 
             <div class="why-item">
-                <span>02</span>
-
-                <div>
-                    <h3>Clear Visual Reporting</h3>
-                    <p>Present complex information through easy-to-understand visuals.</p>
-                </div>
+                <div class="why-icon">▥</div>
+                <h3>Clear Visualisation</h3>
+                <p>Easy-to-understand dashboards that make important information accessible.</p>
             </div>
 
             <div class="why-item">
-                <span>03</span>
-
-                <div>
-                    <h3>Accuracy & Reliability</h3>
-                    <p>Prioritise data quality, validation and consistent reporting.</p>
-                </div>
+                <div class="why-icon">⚙</div>
+                <h3>Process Efficiency</h3>
+                <p>Structured reporting and automation to reduce repetitive manual work.</p>
             </div>
 
         </div>
@@ -371,37 +353,75 @@
 
         <div class="section-heading">
 
-            <span class="eyebrow">FEATURED WORK</span>
+            <span class="eyebrow">OUR PORTFOLIO</span>
 
-            <h2>Projects That <span>Speak Data.</span></h2>
+            <h2>Projects That <span>Showcase Our Work.</span></h2>
 
-            <p>Explore our SQL and Power BI analytics projects.</p>
+            <p>
+                Explore practical data analytics and business intelligence projects.
+            </p>
 
         </div>
 
-        <div class="project-grid">
 
-            <!-- PROJECT 1 -->
+        <div class="portfolio-grid">
+
+
+            <!-- PROJECT 1: GLOBAL ELECTRONICS -->
+
             <div class="project-card">
 
-                <div class="project-visual electronics">
+                <div class="project-visual dashboard-slider">
 
-                    <div class="project-visual-content">
-
-                        <span>RETAIL ANALYTICS</span>
-
-                        <h3>
-                            Global<br>
-                            Electronics
-                        </h3>
-
-                        <div class="mini-bars">
-                            <i></i><i></i><i></i><i></i><i></i>
+                    <div class="slider-heading">
+                        <div>
+                            <span class="project-category">POWER BI PROJECT</span>
+                            <h4 id="slideTitle">Executive Sales Dashboard</h4>
                         </div>
+
+                        <span class="slide-count" id="slideCount">1 / 2</span>
+                    </div>
+
+
+                    <div class="slider-container">
+
+                        <a href="images/global-electronics-executive-dashboard.png"
+                           id="dashboardLink"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <img
+                                src="images/global-electronics-executive-dashboard.png"
+                                id="dashboardImage"
+                                alt="Global Electronics Executive Sales Dashboard"
+                            >
+
+                        </a>
+
+
+                        <button
+                            type="button"
+                            class="slider-arrow prev"
+                            id="prevSlide"
+                            aria-label="Previous dashboard">
+                            &#10094;
+                        </button>
+
+                        <button
+                            type="button"
+                            class="slider-arrow next"
+                            id="nextSlide"
+                            aria-label="Next dashboard">
+                            &#10095;
+                        </button>
 
                     </div>
 
+
+                    <div class="slider-dots" id="sliderDots"></div>
+
                 </div>
+
 
                 <div class="project-info">
 
@@ -410,13 +430,21 @@
                     <h3>Global Electronics Retail Analysis</h3>
 
                     <p>
-                        Retail sales, customer and product performance analysis.
+                        Retail sales analysis covering revenue performance,
+                        customer behaviour, product insights and business trends.
                     </p>
+
+                    <div class="project-tags">
+                        <span>MySQL</span>
+                        <span>Power BI</span>
+                        <span>Sales Analytics</span>
+                    </div>
 
                     <a href="https://github.com/Abhiujjwal03/Global-Electronics-Retail-Analysis"
                        target="_blank"
-                       rel="noopener noreferrer">
-                        Explore Project ↗
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        Explore Project on GitHub ↗
                     </a>
 
                 </div>
@@ -424,47 +452,81 @@
             </div>
 
 
-            <!-- PROJECT 2 -->
+
+            <!-- PROJECT 2: INDIAN E-COMMERCE -->
+
             <div class="project-card">
 
-                <div class="project-visual ecommerce">
+                <div class="project-visual ecommerce-visual">
 
-                    <div class="project-visual-content">
+                    <div class="visual-top">
+                        <span>INDIAN E-COMMERCE</span>
+                        <span class="visual-status">PROJECT PREVIEW</span>
+                    </div>
 
-                        <span>E-COMMERCE ANALYTICS</span>
+                    <div class="visual-kpis">
 
-                        <h3>
-                            Indian<br>
-                            E-Commerce
-                        </h3>
+                        <div>
+                            <span>Orders</span>
+                            <strong>200K+</strong>
+                        </div>
 
-                        <div class="mini-bars">
-                            <i></i><i></i><i></i><i></i><i></i>
+                        <div>
+                            <span>Products</span>
+                            <strong>Analytics</strong>
                         </div>
 
                     </div>
 
+                    <div class="visual-chart">
+
+                        <div class="visual-bars">
+                            <span style="height:38%"></span>
+                            <span style="height:65%"></span>
+                            <span style="height:48%"></span>
+                            <span style="height:82%"></span>
+                            <span style="height:58%"></span>
+                            <span style="height:95%"></span>
+                            <span style="height:72%"></span>
+                        </div>
+
+                    </div>
+
+                    <div class="visual-caption">
+                        Sales & Customer Analytics
+                    </div>
+
                 </div>
+
 
                 <div class="project-info">
 
                     <span class="project-category">SQL • POWER BI</span>
 
-                    <h3>Indian E-Commerce Analytics</h3>
+                    <h3>Indian E-Commerce Sales & Customer Analytics</h3>
 
                     <p>
-                        Sales performance, customer analytics and order trends.
+                        E-commerce analytics project exploring sales,
+                        orders, products, customer behaviour and order trends.
                     </p>
+
+                    <div class="project-tags">
+                        <span>MySQL</span>
+                        <span>Power BI</span>
+                        <span>E-Commerce</span>
+                    </div>
 
                     <a href="https://github.com/Abhiujjwal03/Indian-Ecommerce-Sales-Analytics"
                        target="_blank"
-                       rel="noopener noreferrer">
-                        Explore Project ↗
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        Explore Project on GitHub ↗
                     </a>
 
                 </div>
 
             </div>
+
 
         </div>
 
@@ -476,18 +538,11 @@
 
         <span class="eyebrow">HAVE A DATA CHALLENGE?</span>
 
-        <h2>
-            Let's Turn Your Data Into
-            <span>Opportunity.</span>
-        </h2>
+        <h2>Let's Turn Your Data Into <span>Opportunity.</span></h2>
 
-        <p>
-            Let's discuss how analytics can make your business smarter.
-        </p>
+        <p>Let's discuss how analytics can make your business smarter.</p>
 
-        <a href="#contact" class="btn-primary">
-            Let's Connect ↗
-        </a>
+        <a href="#contact" class="btn-primary">Let's Connect ↗</a>
 
     </section>
 
@@ -501,35 +556,21 @@
 
             <h2>Let's Start a <span>Conversation.</span></h2>
 
-            <p>
-                Have a project, collaboration idea or business requirement?
-            </p>
+            <p>Have a project, collaboration idea or business requirement?</p>
 
         </div>
+
 
         <div class="contact-box">
 
             <div>
-
                 <span class="contact-icon">✉</span>
-
                 <h3>Let's Talk Data.</h3>
-
-                <p>
-                    Reach out to discuss analytics, dashboards and reporting solutions.
-                </p>
-
-                <p>
-                    <a href="mailto:datasellix.business@gmail.com">
-                        datasellix.business@gmail.com
-                    </a>
-                </p>
-
+                <p>Reach out to discuss analytics, dashboards and reporting solutions.</p>
+                <span class="contact-email">datasellix.business@gmail.com</span>
             </div>
 
-            <a href="mailto:datasellix.business@gmail.com"
-               class="btn-primary"
-               id="emailButton">
+            <a href="mailto:datasellix.business@gmail.com" class="btn-primary" id="emailButton">
                 Send an Email ↗
             </a>
 
@@ -537,50 +578,33 @@
 
     </section>
 
-<!-- FOOTER -->
-<footer class="footer">
 
-    <div class="footer-main">
+    <!-- FOOTER -->
+    <footer class="footer">
 
-        <div class="footer-brand">
+        <div class="footer-main">
 
-            <a href="#home" class="logo">
-                <img src="datasellix-logo.png"
-                     alt="DataSellix"
-                     style="width:200px; height:auto; display:block;">
+            <a href="#home" class="footer-logo">
+                <img src="datasellix-logo.png" alt="DataSellix Logo">
             </a>
 
             <p>Data. Sales. Intelligence.</p>
-            <p>Founded by Abhishek</p>
+
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/abhishek-ujjwal00/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                <a href="https://github.com/Abhiujjwal03" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a href="mailto:datasellix.business@gmail.com">Email ↗</a>
+            </div>
 
         </div>
 
-        <div class="footer-social">
-            <span>CONNECT WITH US</span>
-
-            <a href="https://www.linkedin.com/in/abhishek-ujjwal00/"
-               target="_blank" rel="noopener noreferrer">
-                LinkedIn ↗
-            </a>
-
-            <a href="https://github.com/Abhiujjwal03"
-               target="_blank" rel="noopener noreferrer">
-                GitHub ↗
-            </a>
+        <div class="footer-bottom">
+            <p>© <span id="year">2026</span> DataSellix. All Rights Reserved.</p>
+            <a href="#home">Back to top ↑</a>
         </div>
 
-    </div>
+    </footer>
 
-    <div class="footer-bottom">
-
-        <p>© <span id="year">2026</span> DataSellix. All Rights Reserved.</p>
-
-        <a href="#home">Back to top ↑</a>
-
-    </div>
-
-</footer>
-    
 
     <script src="script.js"></script>
 
