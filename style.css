@@ -1443,3 +1443,222 @@ img {
         gap: 14px;
     }
 }
+
+
+/* =========================================
+   SERVICE DETAILS & STARTING PRICES
+========================================= */
+
+.service-detail-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: stretch;
+}
+
+.service-detail-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+    padding: 26px 23px 24px;
+}
+
+.service-detail-card h3 {
+    min-height: 48px;
+    padding-right: 8px;
+}
+
+.service-detail-card > p {
+    min-height: 68px;
+    margin-bottom: 12px;
+}
+
+.service-detail-card ul {
+    list-style: none;
+    margin: 8px 0 18px;
+    padding: 0;
+}
+
+.service-detail-card li {
+    position: relative;
+    color: var(--text);
+    font-size: 12px;
+    line-height: 1.55;
+    padding: 5px 0 5px 17px;
+}
+
+.service-detail-card li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--primary);
+    font-weight: 800;
+}
+
+.service-price {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    border-top: 1px solid var(--border);
+    padding-top: 12px;
+    margin-top: auto;
+}
+
+.service-price strong {
+    color: var(--primary);
+    font-family: 'Outfit', sans-serif;
+    font-size: 19px;
+}
+
+.service-price span {
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.international-price {
+    border-top: 0;
+    padding-top: 9px;
+    margin-top: 0;
+}
+
+.service-quote-link {
+    display: inline-flex;
+    align-self: flex-start;
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 800;
+    margin-top: 17px;
+    transition: 0.2s ease;
+}
+
+.service-quote-link:hover {
+    color: var(--white);
+    transform: translateX(3px);
+}
+
+.pricing-note {
+    max-width: 900px;
+    margin: 30px auto 0;
+    padding: 18px 22px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: rgba(255,255,255,0.025);
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+.pricing-note strong {
+    color: var(--primary);
+}
+
+
+/* =========================================
+   INTERNATIONAL CLIENT SUPPORT
+========================================= */
+
+.global-support {
+    background:
+        radial-gradient(circle at 15% 30%, rgba(34,211,197,0.08), transparent 35%),
+        var(--bg-light);
+}
+
+.global-support-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+.global-copy h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: clamp(30px, 4vw, 43px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.global-copy h2 span {
+    color: var(--primary);
+}
+
+.global-copy > p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 27px;
+    max-width: 540px;
+}
+
+.global-points {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.global-points > div {
+    min-height: 145px;
+    padding: 21px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: rgba(255,255,255,0.03);
+}
+
+.global-points > div > span {
+    display: block;
+    color: var(--primary);
+    font-family: 'Outfit', sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.global-points strong {
+    display: block;
+    color: var(--white);
+    font-family: 'Outfit', sans-serif;
+    font-size: 15px;
+    line-height: 1.4;
+    margin-bottom: 8px;
+}
+
+.global-points p {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.65;
+}
+
+@media (max-width: 1100px) {
+    .service-detail-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .global-support-inner {
+        gap: 35px;
+    }
+}
+
+@media (max-width: 850px) {
+    .global-support-inner {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .service-detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-detail-card h3,
+    .service-detail-card > p {
+        min-height: 0;
+    }
+
+    .global-points {
+        grid-template-columns: 1fr;
+    }
+
+    .global-points > div {
+        min-height: 0;
+    }
+}
